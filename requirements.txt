@@ -1,0 +1,10 @@
+dash
+dash-bootstrap-components
+dash-ag-grid
+pandas
+openpyxl
+plotly
+langchain-groq
+langchain
+langchain-experimental
+python-dotenv
